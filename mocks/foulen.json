@@ -1,15 +1,15 @@
 {
   "privacy_mode": "public",
-  "winrate": 0.4138,
-  "total_matches": 1235,
+  "winrate": 0.4828,
+  "total_matches": 1238,
   "first_match_date": "2021-01-30T22:18:28.000Z",
   "name": "❟❛❟FaLLenAngeL",
   "bans": [],
   "steam64_id": "76561198402512698",
   "id": "9fd199fb-5468-4cf0-93de-728b4de0b112",
   "ranks": {
-    "leetify": -1.8399999999999999,
-    "premier": 16619,
+    "leetify": -1.59,
+    "premier": 17424,
     "faceit": 3,
     "faceit_elo": null,
     "wingman": 8,
@@ -86,38 +86,95 @@
     ]
   },
   "rating": {
-    "aim": 51.5953,
-    "positioning": 50.3989,
-    "utility": 41.948,
-    "clutch": 0.0892,
-    "opening": 0.0095,
-    "ct_leetify": -0.0197,
-    "t_leetify": -0.0172
+    "aim": 48.4047,
+    "positioning": 51.5953,
+    "utility": 42.431,
+    "clutch": 0.0979,
+    "opening": 0.0019,
+    "ct_leetify": -0.0195,
+    "t_leetify": -0.0126
   },
   "stats": {
-    "accuracy_enemy_spotted": 29.3177,
-    "accuracy_head": 13.5219,
-    "counter_strafing_good_shots_ratio": 77.431,
-    "ct_opening_aggression_success_rate": 34.6174,
-    "ct_opening_duel_success_percentage": 29.3635,
-    "flashbang_hit_foe_avg_duration": 2.2536,
-    "flashbang_hit_foe_per_flashbang": 0.4845,
-    "flashbang_hit_friend_per_flashbang": 0.3249,
-    "flashbang_leading_to_kill": 7.9486,
-    "flashbang_thrown": 4.4841,
-    "he_foes_damage_avg": 4.5655,
-    "he_friends_damage_avg": 0.2763,
-    "preaim": 11.1559,
-    "reaction_time_ms": 544.6315,
-    "spray_accuracy": 34.4064,
-    "t_opening_aggression_success_rate": 47.3199,
-    "t_opening_duel_success_percentage": 50.1119,
-    "traded_deaths_success_percentage": 47.4671,
-    "trade_kill_opportunities_per_round": 0.2983,
-    "trade_kills_success_percentage": 39.5981,
-    "utility_on_death_avg": 307.2228
+    "accuracy_enemy_spotted": 29.1268,
+    "accuracy_head": 13.3655,
+    "counter_strafing_good_shots_ratio": 77.8057,
+    "ct_opening_aggression_success_rate": 34.0471,
+    "ct_opening_duel_success_percentage": 28.8798,
+    "flashbang_hit_foe_avg_duration": 2.3944,
+    "flashbang_hit_foe_per_flashbang": 0.4664,
+    "flashbang_hit_friend_per_flashbang": 0.289,
+    "flashbang_leading_to_kill": 6.6528,
+    "flashbang_thrown": 4.6112,
+    "he_foes_damage_avg": 4.6564,
+    "he_friends_damage_avg": 0.2967,
+    "preaim": 11.5763,
+    "reaction_time_ms": 559.3147,
+    "spray_accuracy": 34.407,
+    "t_opening_aggression_success_rate": 46.5404,
+    "t_opening_duel_success_percentage": 53.2402,
+    "traded_deaths_success_percentage": 52.0794,
+    "trade_kill_opportunities_per_round": 0.2878,
+    "trade_kills_success_percentage": 39.9302,
+    "utility_on_death_avg": 318.4959
   },
   "recent_matches": [
+    {
+      "id": "dd0ac239-8ddf-4a34-a13d-3f4a900806c0",
+      "finished_at": "2026-12-06T05:07:21.000Z",
+      "data_source": "matchmaking",
+      "outcome": "win",
+      "rank": 17424,
+      "rank_type": 11,
+      "map_name": "de_dust2",
+      "leetify_rating": -0.0187,
+      "score": [
+        13,
+        10
+      ],
+      "preaim": 10.93,
+      "reaction_time_ms": 547,
+      "accuracy_enemy_spotted": 36.95,
+      "accuracy_head": 6.67,
+      "spray_accuracy": 32.05
+    },
+    {
+      "id": "03ac1ef4-9568-4163-b30e-6e2aae966ab2",
+      "finished_at": "2026-12-06T04:26:36.000Z",
+      "data_source": "matchmaking",
+      "outcome": "win",
+      "rank": 16957,
+      "rank_type": 11,
+      "map_name": "de_cache",
+      "leetify_rating": -0.0471,
+      "score": [
+        13,
+        11
+      ],
+      "preaim": 16.39,
+      "reaction_time_ms": 750,
+      "accuracy_enemy_spotted": 26.42,
+      "accuracy_head": 12.73,
+      "spray_accuracy": 33.33
+    },
+    {
+      "id": "69590187-9895-4e21-bf56-a0ae6c2d36b6",
+      "finished_at": "2026-12-06T03:51:33.000Z",
+      "data_source": "matchmaking",
+      "outcome": "loss",
+      "rank": 16516,
+      "rank_type": 11,
+      "map_name": "de_mirage",
+      "leetify_rating": -0.0801,
+      "score": [
+        6,
+        13
+      ],
+      "preaim": 8.23,
+      "reaction_time_ms": 523,
+      "accuracy_enemy_spotted": 25.64,
+      "accuracy_head": 6.67,
+      "spray_accuracy": 30.56
+    },
     {
       "id": "182cc126-9a9e-45b4-b657-5cc2296f2064",
       "finished_at": "2026-11-29T18:33:03.000Z",
@@ -1960,69 +2017,7 @@
       "accuracy_enemy_spotted": 32.09,
       "accuracy_head": 12.2,
       "spray_accuracy": 34.62
-    },
-    {
-      "id": "f87c7848-fd5c-472c-84b6-3535d435bc4e",
-      "finished_at": "2026-04-29T02:38:32.000Z",
-      "data_source": "matchmaking",
-      "outcome": "loss",
-      "rank": 8,
-      "rank_type": 12,
-      "map_name": "de_cache",
-      "leetify_rating": 0.0391,
-      "score": [
-        3,
-        13
-      ],
-      "preaim": 8.14,
-      "reaction_time_ms": 609,
-      "accuracy_enemy_spotted": 28.75,
-      "accuracy_head": 13.64,
-      "spray_accuracy": 32.43
-    },
-    {
-      "id": "b3735119-5c6f-407c-b8bf-7e5678eb0904",
-      "finished_at": "2026-04-29T02:28:19.000Z",
-      "data_source": "matchmaking",
-      "outcome": "win",
-      "rank": 8,
-      "rank_type": 12,
-      "map_name": "de_cache",
-      "leetify_rating": -0.0787,
-      "score": [
-        3,
-        2
-      ],
-      "preaim": 30.17,
-      "reaction_time_ms": 703,
-      "accuracy_enemy_spotted": 63.16,
-      "accuracy_head": 8.33,
-      "spray_accuracy": 100
-    },
-    {
-      "id": "8f46079e-71ed-46ba-a25b-1bb2c10b8c95",
-      "finished_at": "2026-04-29T01:49:07.000Z",
-      "data_source": "matchmaking_competitive",
-      "outcome": "loss",
-      "rank": 0,
-      "rank_type": 12,
-      "map_name": "de_cache",
-      "leetify_rating": 0.0023,
-      "score": [
-        9,
-        13
-      ],
-      "preaim": 13.45,
-      "reaction_time_ms": 594,
-      "accuracy_enemy_spotted": 27.13,
-      "accuracy_head": 22.03,
-      "spray_accuracy": 28.57
     }
   ],
-  "recent_teammates": [
-    {
-      "steam64_id": "76561199226399136",
-      "recent_matches_count": 11
-    }
-  ]
+  "recent_teammates": []
 }
