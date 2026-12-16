@@ -1,14 +1,14 @@
 {
   "privacy_mode": "public",
-  "winrate": 0.48,
-  "total_matches": 679,
+  "winrate": 0.5,
+  "total_matches": 680,
   "first_match_date": "2022-08-25T16:35:27.000Z",
   "name": "Angeli",
   "bans": [],
   "steam64_id": "76561198083071115",
   "id": "5a42bac2-3c59-48eb-a259-eff6b8c67ae5",
   "ranks": {
-    "leetify": -2.94,
+    "leetify": -2.8899999999999997,
     "premier": null,
     "faceit": null,
     "faceit_elo": null,
@@ -45,7 +45,7 @@
       },
       {
         "map_name": "de_anubis",
-        "rank": 0
+        "rank": 5
       },
       {
         "map_name": "de_mirage",
@@ -71,35 +71,35 @@
   },
   "rating": {
     "aim": 35.9424,
-    "positioning": 50.7978,
-    "utility": 6.3489,
-    "clutch": 0.0632,
-    "opening": -0.0083,
-    "ct_leetify": -0.0199,
-    "t_leetify": -0.0391
+    "positioning": 51.1967,
+    "utility": 6.3323,
+    "clutch": 0.0646,
+    "opening": -0.0105,
+    "ct_leetify": -0.019,
+    "t_leetify": -0.039
   },
   "stats": {
-    "accuracy_enemy_spotted": 28.8758,
-    "accuracy_head": 16.2715,
-    "counter_strafing_good_shots_ratio": 72.0262,
-    "ct_opening_aggression_success_rate": 49.4993,
-    "ct_opening_duel_success_percentage": 44.9779,
+    "accuracy_enemy_spotted": 28.9544,
+    "accuracy_head": 15.7747,
+    "counter_strafing_good_shots_ratio": 71.8944,
+    "ct_opening_aggression_success_rate": 50.8347,
+    "ct_opening_duel_success_percentage": 44.6442,
     "flashbang_hit_foe_avg_duration": 0.1865,
     "flashbang_hit_foe_per_flashbang": 0.081,
     "flashbang_hit_friend_per_flashbang": 0.1369,
     "flashbang_leading_to_kill": 0,
-    "flashbang_thrown": 0.5142,
+    "flashbang_thrown": 0.4741,
     "he_foes_damage_avg": 2.2988,
     "he_friends_damage_avg": 0.0768,
-    "preaim": 11.3461,
-    "reaction_time_ms": 656.4925,
-    "spray_accuracy": 30.7053,
-    "t_opening_aggression_success_rate": 51.1685,
-    "t_opening_duel_success_percentage": 38.5894,
-    "traded_deaths_success_percentage": 49.5062,
-    "trade_kill_opportunities_per_round": 0.2371,
-    "trade_kills_success_percentage": 34.38,
-    "utility_on_death_avg": 45.5259
+    "preaim": 11.1282,
+    "reaction_time_ms": 660.8598,
+    "spray_accuracy": 31.0512,
+    "t_opening_aggression_success_rate": 49.1651,
+    "t_opening_duel_success_percentage": 37.5208,
+    "traded_deaths_success_percentage": 51.5096,
+    "trade_kill_opportunities_per_round": 0.2337,
+    "trade_kills_success_percentage": 35.7155,
+    "utility_on_death_avg": 49.5326
   },
   "recent_matches": [
     {
@@ -139,6 +139,25 @@
       "accuracy_enemy_spotted": 32.67,
       "accuracy_head": 19.23,
       "spray_accuracy": 31.25
+    },
+    {
+      "id": "ea26afbc-4905-4fd9-9e7f-daa2795f2e5a",
+      "finished_at": "2026-11-29T16:38:18.000Z",
+      "data_source": "matchmaking",
+      "outcome": "win",
+      "rank": 5,
+      "rank_type": 12,
+      "map_name": "de_anubis",
+      "leetify_rating": -0.0196,
+      "score": [
+        13,
+        11
+      ],
+      "preaim": 8.93,
+      "reaction_time_ms": 672,
+      "accuracy_enemy_spotted": 29.23,
+      "accuracy_head": 6.9,
+      "spray_accuracy": 29.41
     },
     {
       "id": "00ff4ff7-3088-4bd3-9370-c616310be7ee",
@@ -1982,31 +2001,12 @@
       "accuracy_enemy_spotted": 32.12,
       "accuracy_head": 14.29,
       "spray_accuracy": 37.25
-    },
-    {
-      "id": "6dc99cfb-1b2c-49d6-a797-9cd32ee2da80",
-      "finished_at": "2025-09-19T01:36:44.000Z",
-      "data_source": "matchmaking",
-      "outcome": "loss",
-      "rank": 5,
-      "rank_type": 12,
-      "map_name": "de_dust2",
-      "leetify_rating": -0.0151,
-      "score": [
-        11,
-        13
-      ],
-      "preaim": 12.67,
-      "reaction_time_ms": 992,
-      "accuracy_enemy_spotted": 27.23,
-      "accuracy_head": 13.33,
-      "spray_accuracy": 21.43
     }
   ],
   "recent_teammates": [
     {
       "steam64_id": "76561198397943869",
-      "recent_matches_count": 17
+      "recent_matches_count": 18
     },
     {
       "steam64_id": "76561198402512698",
@@ -2018,7 +2018,7 @@
     },
     {
       "steam64_id": "76561199679487431",
-      "recent_matches_count": 66
+      "recent_matches_count": 65
     },
     {
       "steam64_id": "76561199747942648",
@@ -2026,7 +2026,7 @@
     },
     {
       "steam64_id": "76561198020209185",
-      "recent_matches_count": 26
+      "recent_matches_count": 25
     },
     {
       "steam64_id": "76561199014407329",

@@ -1,7 +1,7 @@
 {
   "privacy_mode": "public",
   "winrate": 0.5667,
-  "total_matches": 1320,
+  "total_matches": 1321,
   "first_match_date": "2024-04-09T03:29:34.000Z",
   "name": "Dedos de Cheetos",
   "bans": [],
@@ -763,6 +763,25 @@
       "accuracy_enemy_spotted": 32.2,
       "accuracy_head": 12.82,
       "spray_accuracy": 52
+    },
+    {
+      "id": "ea26afbc-4905-4fd9-9e7f-daa2795f2e5a",
+      "finished_at": "2026-11-29T16:38:18.000Z",
+      "data_source": "matchmaking",
+      "outcome": "win",
+      "rank": 4,
+      "rank_type": 12,
+      "map_name": "de_anubis",
+      "leetify_rating": 0.002,
+      "score": [
+        13,
+        11
+      ],
+      "preaim": 11.93,
+      "reaction_time_ms": 680,
+      "accuracy_enemy_spotted": 34.52,
+      "accuracy_head": 21.67,
+      "spray_accuracy": 35
     },
     {
       "id": "1ef9a91f-677c-49b4-a566-6599dc7d1b01",
@@ -1998,31 +2017,12 @@
       "accuracy_enemy_spotted": 36.22,
       "accuracy_head": 28,
       "spray_accuracy": 40.91
-    },
-    {
-      "id": "4505ac90-7fd7-43d3-8a0a-41380100c9c9",
-      "finished_at": "2026-09-14T21:57:48.000Z",
-      "data_source": "matchmaking",
-      "outcome": "loss",
-      "rank": 0,
-      "rank_type": 11,
-      "map_name": "de_mirage",
-      "leetify_rating": 0.022,
-      "score": [
-        9,
-        13
-      ],
-      "preaim": 10.85,
-      "reaction_time_ms": 797,
-      "accuracy_enemy_spotted": 40.09,
-      "accuracy_head": 14.61,
-      "spray_accuracy": 60
     }
   ],
   "recent_teammates": [
     {
       "steam64_id": "76561198241857054",
-      "recent_matches_count": 82
+      "recent_matches_count": 81
     },
     {
       "steam64_id": "76561199020941150",
