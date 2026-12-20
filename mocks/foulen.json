@@ -124,6 +124,7 @@
       "data_source": "gamers_club",
       "outcome": "loss",
       "rank": 9,
+      "rank_type": null,
       "map_name": "de_mirage",
       "leetify_rating": -0.0578,
       "score": [
@@ -142,6 +143,7 @@
       "data_source": "gamers_club",
       "outcome": "win",
       "rank": 9,
+      "rank_type": null,
       "map_name": "de_dust2",
       "leetify_rating": -0.0316,
       "score": [
