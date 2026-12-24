@@ -10,8 +10,8 @@
   "ranks": {
     "leetify": -3.26,
     "premier": null,
-    "faceit": null,
-    "faceit_elo": null,
+    "faceit": 4,
+    "faceit_elo": 1000,
     "wingman": null,
     "renown": null,
     "competitive": [

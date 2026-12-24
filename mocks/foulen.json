@@ -11,7 +11,7 @@
     "leetify": -2.4699999999999998,
     "premier": 18478,
     "faceit": 3,
-    "faceit_elo": null,
+    "faceit_elo": 771,
     "wingman": 8,
     "renown": null,
     "competitive": [
@@ -200,7 +200,6 @@
       "data_source": "gamers_club",
       "outcome": "loss",
       "rank": 9,
-      "rank_type": null,
       "map_name": "de_mirage",
       "leetify_rating": -0.0578,
       "score": [
@@ -219,7 +218,6 @@
       "data_source": "gamers_club",
       "outcome": "win",
       "rank": 9,
-      "rank_type": null,
       "map_name": "de_dust2",
       "leetify_rating": -0.0316,
       "score": [
