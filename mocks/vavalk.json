@@ -1,14 +1,14 @@
 {
   "privacy_mode": "public",
-  "winrate": 0.4828,
-  "total_matches": 1048,
+  "winrate": 0.5172,
+  "total_matches": 1049,
   "first_match_date": "2024-08-05T01:40:34.000Z",
   "name": "OffGamer_21",
   "bans": [],
   "steam64_id": "76561199679487431",
   "id": "6a10c899-60d6-4eee-8e0d-ddc5596d26cd",
   "ranks": {
-    "leetify": 3.09,
+    "leetify": 2.8899999999999997,
     "premier": null,
     "faceit": 4,
     "faceit_elo": 981,
@@ -70,38 +70,57 @@
     ]
   },
   "rating": {
-    "aim": 68.4386,
-    "positioning": 57.1424,
-    "utility": 61.0338,
-    "clutch": 0.1212,
-    "opening": 0.0358,
-    "ct_leetify": 0.0241,
-    "t_leetify": 0.0378
+    "aim": 68.7933,
+    "positioning": 59.8706,
+    "utility": 61.2925,
+    "clutch": 0.1169,
+    "opening": 0.0379,
+    "ct_leetify": 0.0183,
+    "t_leetify": 0.0396
   },
   "stats": {
-    "accuracy_enemy_spotted": 40.175,
-    "accuracy_head": 11.3956,
-    "counter_strafing_good_shots_ratio": 73.558,
-    "ct_opening_aggression_success_rate": 55.9806,
-    "ct_opening_duel_success_percentage": 53.8808,
-    "flashbang_hit_foe_avg_duration": 2.8705,
-    "flashbang_hit_foe_per_flashbang": 0.5806,
-    "flashbang_hit_friend_per_flashbang": 0.3874,
-    "flashbang_leading_to_kill": 7.6798,
-    "flashbang_thrown": 8.1625,
-    "he_foes_damage_avg": 8.425,
-    "he_friends_damage_avg": 0.151,
-    "preaim": 10.7523,
-    "reaction_time_ms": 556.7329,
-    "spray_accuracy": 42.0596,
-    "t_opening_aggression_success_rate": 63.2973,
-    "t_opening_duel_success_percentage": 44.1282,
-    "traded_deaths_success_percentage": 37.6149,
-    "trade_kill_opportunities_per_round": 0.1949,
-    "trade_kills_success_percentage": 47.2495,
-    "utility_on_death_avg": 426.3357
+    "accuracy_enemy_spotted": 39.8713,
+    "accuracy_head": 11.5347,
+    "counter_strafing_good_shots_ratio": 73.6089,
+    "ct_opening_aggression_success_rate": 56.6073,
+    "ct_opening_duel_success_percentage": 53.8256,
+    "flashbang_hit_foe_avg_duration": 2.857,
+    "flashbang_hit_foe_per_flashbang": 0.5893,
+    "flashbang_hit_friend_per_flashbang": 0.4011,
+    "flashbang_leading_to_kill": 7.3116,
+    "flashbang_thrown": 8.4591,
+    "he_foes_damage_avg": 8.7212,
+    "he_friends_damage_avg": 0.1489,
+    "preaim": 10.7499,
+    "reaction_time_ms": 558.8149,
+    "spray_accuracy": 43.2457,
+    "t_opening_aggression_success_rate": 66.6668,
+    "t_opening_duel_success_percentage": 47.7705,
+    "traded_deaths_success_percentage": 39.9266,
+    "trade_kill_opportunities_per_round": 0.1922,
+    "trade_kills_success_percentage": 48.7122,
+    "utility_on_death_avg": 429.5765
   },
   "recent_matches": [
+    {
+      "id": "3a9dd12d-0efe-4934-b7af-84b1301649ca",
+      "finished_at": "2027-01-01T01:00:12.000Z",
+      "data_source": "matchmaking",
+      "outcome": "win",
+      "rank": 6,
+      "rank_type": 12,
+      "map_name": "de_inferno",
+      "leetify_rating": -0.0145,
+      "score": [
+        13,
+        11
+      ],
+      "preaim": 9.91,
+      "reaction_time_ms": 531,
+      "accuracy_enemy_spotted": 34.92,
+      "accuracy_head": 10.39,
+      "spray_accuracy": 51.85
+    },
     {
       "id": "7654436e-ae4f-4eec-a7f2-4b8716bd4d85",
       "finished_at": "2027-01-01T00:17:20.000Z",
@@ -1982,25 +2001,6 @@
       "accuracy_enemy_spotted": 33.87,
       "accuracy_head": 14.67,
       "spray_accuracy": 35.14
-    },
-    {
-      "id": "3995f061-437b-426b-b0d1-0b71033b6c2a",
-      "finished_at": "2026-09-27T23:46:10.000Z",
-      "data_source": "matchmaking",
-      "outcome": "win",
-      "rank": 4,
-      "rank_type": 12,
-      "map_name": "de_inferno",
-      "leetify_rating": 0.1099,
-      "score": [
-        13,
-        11
-      ],
-      "preaim": 5.86,
-      "reaction_time_ms": 469,
-      "accuracy_enemy_spotted": 43.41,
-      "accuracy_head": 8.57,
-      "spray_accuracy": 27.5
     }
   ],
   "recent_teammates": [
@@ -2010,7 +2010,7 @@
     },
     {
       "steam64_id": "76561198083071115",
-      "recent_matches_count": 23
+      "recent_matches_count": 22
     }
   ]
 }
