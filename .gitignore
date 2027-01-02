@@ -3,6 +3,11 @@
 Thumbs.db
 *.log
 
+# Dependencies & environment
+node_modules/
+.env
+.env.*
+
 # IDE files
 .vscode/
 .idea/

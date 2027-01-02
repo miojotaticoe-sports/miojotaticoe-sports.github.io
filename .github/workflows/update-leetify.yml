@@ -8,9 +8,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-leetify
+  cancel-in-progress: false
+
 jobs:
   update-stats:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
       - name: Checkout Repository
@@ -20,6 +25,12 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 24
+
+      - name: Check JS syntax
+        run: |
+          node --check data.js
+          node --check script.js
+          node --check scripts/fetch-leetify.js
 
       - name: Fetch Leetify API Data
         env:

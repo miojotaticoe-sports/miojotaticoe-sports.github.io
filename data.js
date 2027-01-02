@@ -34,16 +34,8 @@ const siteData = {
     { nome: "Risadinha", funcao: "Support", foto: "avatars/risadinha.png", status: "Lurker", mockFile: "mocks/risadinha.json", leetifyId: "5daee43b-21fa-4a1a-8529-fa66120c9bfe", steam64_id: "76561198241857054" }
   ],
 
-  conquistas: [
-    { titulo: "13 - 0 Perfeito", desc: "Vitória esmagadora na Dust II sem perder um único round.", data: "2026", icone: "🏆" },
-    { titulo: "Clutch 1v4 Inesquecível", desc: "Foulen garante o round de AWP no pistol contra 4 inimigos.", data: "2026", icone: "⚡" },
-    { titulo: "Campeões do Corujão", desc: "1º Lugar no torneio amador de sexta-feira à noite.", data: "2026", icone: "🥇" },
-    { titulo: "O Flash Mágico", desc: "Partida vencida com o time inteiro cego pelo Ostaquinho.", data: "2026", icone: "💥" }
-  ],
-
   noticias: [
     {
-      id: 1,
       titulo: "Miojo Tático renova com Vavalk por mais 5 pacotes de Miojo Galinha Caipira",
       data: "18/08/2026",
       categoria: "CONTRATAÇÕES",
@@ -51,7 +43,6 @@ const siteData = {
       conteudo: "A diretoria do Miojo Tático E-Sports anunciou hoje a renovação do contrato de Vavalk. O jogador, que atualmente lidera o Leetify Rating da equipe com impressionantes +4.13, aceitou a proposta salarial que inclui 5 pacotes de miojo sabor Galinha Caipira e direito a escolher o mapa da próxima partida."
     },
     {
-      id: 2,
       titulo: "Análise Tática: Por que rushar B no eco funciona 40% das vezes",
       data: "16/08/2026",
       categoria: "ESTRATÉGIA",
@@ -59,7 +50,6 @@ const siteData = {
       conteudo: "Segundo dados extraídos do Leetify, o Miojo Tático possui uma taxa de sucesso de 40% em rounds eco quando todos os 5 jogadores correm juntos para o bombsite B sem olhar para trás. 'Se nós não sabemos o que estamos fazendo, o inimigo também não sabe', declarou o IGL Lucão."
     },
     {
-      id: 3,
       titulo: "Lucão anuncia nova tática 'Fake A, Corre B e Reza'",
       data: "12/08/2026",
       categoria: "TREINAMENTO",
@@ -69,10 +59,10 @@ const siteData = {
   ],
 
   loja: [
-    { id: "jersey", nome: "Jersey Oficial Cyberpunk 2026", preco: "R$ 139,90", tag: "NOVO", foto: "logo.png", status: "disponivel" },
-    { id: "mousepad", nome: "Mousepad Gigante Sabor Galinha Caipira", preco: "R$ 59,90", tag: "MAIS VENDIDO", foto: "logo.png", status: "esgotado" },
-    { id: "caneca", nome: "Caneca 'Chamando Tática Duvidosa'", preco: "R$ 39,90", tag: "EXCLUSIVO", foto: "logo.png", status: "disponivel" },
-    { id: "dipirona", nome: "Kit Dipirona 500mg Pós-Premier", preco: "R$ 19,90", tag: "ESSENCIAL", foto: "logo.png", status: "disponivel" }
+    { nome: "Jersey Oficial Cyberpunk 2026", preco: "R$ 139,90", tag: "NOVO", foto: "logo.png", status: "disponivel" },
+    { nome: "Mousepad Gigante Sabor Galinha Caipira", preco: "R$ 59,90", tag: "MAIS VENDIDO", foto: "logo.png", status: "esgotado" },
+    { nome: "Caneca 'Chamando Tática Duvidosa'", preco: "R$ 39,90", tag: "EXCLUSIVO", foto: "logo.png", status: "disponivel" },
+    { nome: "Kit Dipirona 500mg Pós-Premier", preco: "R$ 19,90", tag: "ESSENCIAL", foto: "logo.png", status: "disponivel" }
   ],
 
   patrocinadores: [

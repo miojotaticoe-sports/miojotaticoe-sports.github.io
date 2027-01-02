@@ -5,14 +5,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Miojo Tático E-Sports</title>
+  <meta name="description"
+    content="Site oficial da equipe Miojo Tático de CS2: estatísticas em tempo real via Leetify, histórico de partidas, hall da fama, comparador X1 e muito mais." />
+  <link rel="canonical" href="https://miojotaticoe-sports.github.io/" />
   <link rel="icon" type="image/png" href="logo.png" />
 
   <!-- Metatags Open Graph (Preview em links no WhatsApp, Discord e Redes Sociais) -->
   <meta property="og:title" content="Miojo Tático E-Sports" />
   <meta property="og:description"
     content="Estatísticas oficiais e partidas da equipe Miojo Tático em tempo real via Leetify." />
-  <meta property="og:image" content="logo.png" />
+  <meta property="og:url" content="https://miojotaticoe-sports.github.io/" />
+  <meta property="og:image" content="https://miojotaticoe-sports.github.io/logo.png" />
   <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
 
   <!-- Google Fonts Profissionais: Outfit (Títulos) & Inter (Corpo) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,7 +26,7 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800;900&display=swap"
     rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css?v=1.0.2" />
+  <link rel="stylesheet" href="styles.css?v=1.0.4" />
 </head>
 
 <body>
@@ -29,10 +34,11 @@
   <header class="header">
     <div class="logo-area">
       <img src="logo.png" alt="Logo Miojo Tático" class="logo-img" />
-      <h1 class="logo-text">Miojo Tático E-Sports</h1>
+      <div class="logo-text">Miojo Tático E-Sports</div>
     </div>
 
-    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    <button type="button" class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"
+      onclick="toggleMenu()">☰</button>
 
     <nav id="menu" class="menu">
       <a href="#hero">Home</a>
@@ -115,9 +121,9 @@
 
     <div class="versus-container">
       <div class="versus-selectors">
-        <select id="playerSelect1" class="versus-select" onchange="compararJogadores()"></select>
+        <select id="playerSelect1" class="versus-select" aria-label="Jogador 1" onchange="compararJogadores()"></select>
         <span class="versus-vs-badge">VS</span>
-        <select id="playerSelect2" class="versus-select" onchange="compararJogadores()"></select>
+        <select id="playerSelect2" class="versus-select" aria-label="Jogador 2" onchange="compararJogadores()"></select>
       </div>
 
       <div class="versus-comparison" id="versusResults">
@@ -183,16 +189,17 @@
 
   <!-- Modal de Detalhes do Jogador -->
   <div id="playerModal" class="modal-backdrop" onclick="fecharModal(event)">
-    <div class="modal-content" onclick="event.stopPropagation()">
-      <button class="modal-close" onclick="fecharModalDirect()">&times;</button>
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalHeading"
+      onclick="event.stopPropagation()">
+      <button type="button" class="modal-close" aria-label="Fechar" onclick="fecharModalDirect()">&times;</button>
       <div id="modalBody">
         <!-- Conteúdo dinâmico renderizado pelo JS -->
       </div>
     </div>
   </div>
 
-  <script src="data.js"></script>
-  <script src="script.js"></script>
+  <script src="data.js?v=1.0.4"></script>
+  <script src="script.js?v=1.0.4"></script>
 </body>
 
 </html>
